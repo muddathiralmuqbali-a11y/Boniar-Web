@@ -1,0 +1,94 @@
+[
+  {
+    "asset": "/assets/cities/sultan-haitham-hero.png",
+    "type": "generated themed asset",
+    "reference_sources": [
+      "https://www.som.com/projects/sultan-haitham-city/",
+      "https://oman.housing.gov.om/mipim2026"
+    ],
+    "note": "Generated to match Boniar theme instead of shipping third-party masterplan renders."
+  },
+  {
+    "asset": "/assets/cities/sultan-haitham-landscape.png",
+    "type": "generated themed asset",
+    "reference_sources": [
+      "https://www.som.com/projects/sultan-haitham-city/"
+    ],
+    "note": "Used for Sultan Haitham City lifestyle/landscape context."
+  },
+  {
+    "asset": "/assets/districts/wadi-zaha.png",
+    "type": "generated themed asset",
+    "reference_sources": [
+      "https://www.wadizaha-om.com/",
+      "https://mohup.gov.om/en/projects/neighborhood/vqtan2n5gwehf88gb5p1agab?type=project"
+    ],
+    "note": "Generated for theme consistency, with Wadi Zaha facts sourced from official public material."
+  },
+  {
+    "asset": "/assets/districts/hay-alahlam.png",
+    "type": "generated themed asset",
+    "reference_sources": [
+      "https://mohup.gov.om/en/projects/neighborhood/ae1617a8yw73nawecr88ra47",
+      "https://www.zawya.com/en/projects/construction/dream-villa-group-unveils-al-ahlam-district-in-sultan-haitham-city-in-oman-oppycj4r"
+    ],
+    "note": "Generated for theme consistency, with Hay Al Ahlam/Dream Villa facts sourced from official and public reporting."
+  },
+  {
+    "asset": "/assets/people/omani-family-life.png",
+    "type": "generated themed lifestyle image",
+    "reference_sources": [],
+    "note": "Generated as a premium lifestyle image with real warm background; replaces prior checkerboard-style cutout."
+  },
+  {
+    "asset": "/assets/people/omani-neighborhood-walk.png",
+    "type": "generated themed lifestyle image",
+    "reference_sources": [],
+    "note": "Generated as a supporting family-neighborhood image with no transparent/checkerboard background."
+  },
+  {
+    "asset": "/assets/oman/heritage-elder.png",
+    "type": "generated themed asset",
+    "reference_sources": [],
+    "note": "Recreated from Omani heritage portrait direction and color-graded for Boniar's ivory, espresso, and bronze theme."
+  },
+  {
+    "asset": "/assets/oman/heritage-young.png",
+    "type": "generated themed asset",
+    "reference_sources": [],
+    "note": "Recreated from Omani cultural portrait direction and used to add warmth to the homepage conversion story."
+  },
+  {
+    "asset": "/assets/oman/hajar-road.png",
+    "type": "generated themed asset",
+    "reference_sources": [],
+    "note": "Generated Oman mountain-road visual for place confidence and national promotion."
+  },
+  {
+    "asset": "/assets/oman/oman-arches.png",
+    "type": "generated themed asset",
+    "reference_sources": [],
+    "note": "Generated Omani architecture visual for cultural trust and premium atmosphere."
+  },
+  {
+    "asset": "/assets/oman/future-city-aerial.png",
+    "type": "generated themed asset",
+    "reference_sources": [
+      "https://www.som.com/projects/sultan-haitham-city/",
+      "https://oman.housing.gov.om/mipim2026"
+    ],
+    "note": "Generated future-city aerial inspired by Oman future-city planning, not a copied third-party render."
+  },
+  {
+    "asset": "/assets/founders/esam-al-harthi-original.png",
+    "type": "approved founder portrait",
+    "reference_sources": [],
+    "note": "Copied from Boniar/Founders/Issam Al Harthi.png and shown on the left as Esam Al Harthi."
+  },
+  {
+    "asset": "/assets/founders/mohammed-al-harthi-original.png",
+    "type": "approved founder portrait",
+    "reference_sources": [],
+    "note": "Copied from Boniar/Founders/Mohammed Al Harthi.png and shown on the right as Mohammed Al Harthi."
+  }
+]
